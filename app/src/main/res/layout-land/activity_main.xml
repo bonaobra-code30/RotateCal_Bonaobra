@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/sky_blue"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="CALCULATOR ROTATE"
+        android:textColor="@color/text_main"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <LinearLayout
+        android:id="@+id/llButtons"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvTitle">
+
+        <Button
+            android:id="@+id/btnAdd"
+            android:layout_width="120dp"
+            android:layout_height="50dp"
+            android:layout_margin="8dp"
+            android:backgroundTint="@color/btn_add"
+            android:text="+"
+            android:textColor="@android:color/white"
+            android:textSize="20sp"
+            app:cornerRadius="25dp" />
+
+        <Button
+            android:id="@+id/btnSub"
+            android:layout_width="120dp"
+            android:layout_height="50dp"
+            android:layout_margin="8dp"
+            android:backgroundTint="@color/btn_sub"
+            android:text="-"
+            android:textColor="@android:color/white"
+            android:textSize="20sp"
+            app:cornerRadius="25dp" />
+
+        <Button
+            android:id="@+id/btnMul"
+            android:layout_width="120dp"
+            android:layout_height="50dp"
+            android:layout_margin="8dp"
+            android:backgroundTint="@color/btn_mul"
+            android:text="*"
+            android:textColor="@android:color/white"
+            android:textSize="20sp"
+            app:cornerRadius="25dp" />
+
+        <Button
+            android:id="@+id/btnDiv"
+            android:layout_width="120dp"
+            android:layout_height="50dp"
+            android:layout_margin="8dp"
+            android:backgroundTint="@color/btn_div"
+            android:text="/"
+            android:textColor="@android:color/white"
+            android:textSize="20sp"
+            app:cornerRadius="25dp" />
+    </LinearLayout>
+
+    <EditText
+        android:id="@+id/etFirstNumber"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="@color/text_main"
+        android:hint="Enter First Number:"
+        android:inputType="numberDecimal"
+        android:textColor="@color/text_main"
+        android:textColorHint="@color/text_main"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/llButtons" />
+
+    <EditText
+        android:id="@+id/etSecondNumber"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="@color/text_main"
+        android:hint="Enter Second Number:"
+        android:inputType="numberDecimal"
+        android:textColor="@color/text_main"
+        android:textColorHint="@color/text_main"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/etFirstNumber" />
+
+    <TextView
+        android:id="@+id/tvResult"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="16dp"
+        android:text="Result:"
+        android:textColor="@color/text_main"
+        android:textSize="20sp"
+        android:textStyle="bold|italic"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/etSecondNumber" />
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="32dp"
+        android:text="By.Juzian Xavier L. Bonaobra"
+        android:textColor="@color/text_main"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/llButtons" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
